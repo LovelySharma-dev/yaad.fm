@@ -1,0 +1,58 @@
+[
+  {
+    "id": "purani-yaadein",
+    "name": "Purani Yaadein",
+    "subtitle": "Cassette Store Lofi",
+    "pillar": "Beats",
+    "image": "/backgrounds/oldCdShop.png",
+    "audioUrl": "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112191.mp3"
+  },
+  {
+    "id": "monsoon-street",
+    "name": "Monsoon Street",
+    "subtitle": "Chai & Rainy Streets",
+    "pillar": "Waves",
+    "image": "/backgrounds/RainStreet.png",
+    "audioUrl": "https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=rain-and-thunder-110218.mp3"
+  },
+  {
+    "id": "late-night-safar",
+    "name": "Late Night Safar",
+    "subtitle": "Highway Dhaba & Night Drive",
+    "pillar": "Beats",
+    "image": "/backgrounds/CarDhaba.png",
+    "audioUrl": "https://cdn.pixabay.com/download/audio/2022/01/18/audio_d0a13f69d2.mp3?filename=chill-lofi-song-8444.mp3"
+  },
+  {
+    "id": "safar-express",
+    "name": "Safar Express",
+    "subtitle": "Nizamuddin Railway Ambience",
+    "pillar": "Waves",
+    "image": "/backgrounds/train.jpg",
+    "audioUrl": "https://cdn.pixabay.com/download/audio/2022/10/14/audio_9939f7922f.mp3?filename=lofi-chill-123445.mp3"
+  },
+  {
+    "id": "kite-festival",
+    "name": "Rooftop Adda",
+    "subtitle": "Makar Sankranti Golden Hour",
+    "pillar": "Beats",
+    "image": "/backgrounds/KiteFestival.png",
+    "audioUrl": "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112191.mp3"
+  },
+  {
+    "id": "single-screen",
+    "name": "Housefull Cinema",
+    "subtitle": "Neon Theater Nostalgia",
+    "pillar": "Beats",
+    "image": "/backgrounds/cinemaHall.png",
+    "audioUrl": "https://cdn.pixabay.com/download/audio/2022/01/18/audio_d0a13f69d2.mp3?filename=chill-lofi-song-8444.mp3"
+  },
+  {
+    "id": "gramin-safar",
+    "name": "Gramin Safar",
+    "subtitle": "Village Bus Stop & Morning Birds",
+    "pillar": "Waves",
+    "image": "/backgrounds/VillageBus.png",
+    "audioUrl": "https://cdn.pixabay.com/download/audio/2022/10/14/audio_9939f7922f.mp3?filename=lofi-chill-123445.mp3"
+  }
+]
