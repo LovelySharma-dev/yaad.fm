@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import stations from "@/public/content/stations.json";
+import {PomodoroTimer} from "../components/timer/PomodoroTimer";
 
 export default function Home() {
   const [currentStationIndex, setCurrentStationIndex] = useState(0);
@@ -51,13 +52,13 @@ export default function Home() {
         </div>
 
         {/* Live Clock Widget */}
-        <div className="bg-black/50 backdrop-blur-md px-5 py-2 rounded-full border border-white/10 shadow-xl">
-          <span className="text-lg font-mono text-amber-100 tracking-wider">
-            {time || "00:00:00"}
-          </span>
-          {/* <div className="timer retro">
-            <p className="text-3xl font-bold text-amber-200">{time}</p>
-          </div> */}
+        <div className="flex items-center space-x-3">
+          <PomodoroTimer />
+          <div className="bg-black/50 backdrop-blur-md px-5 py-2 rounded-full border border-white/10 shadow-xl hidden sm:block">
+            <span className="text-lg font-mono text-amber-100 tracking-wider">
+              {time || "00:00:00"}
+            </span>
+          </div>
         </div>
       </header>
 
