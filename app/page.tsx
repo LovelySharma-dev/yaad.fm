@@ -278,6 +278,14 @@ export default function Home() {
               >
                 sip • drift • focus
               </p>
+              <a
+                href="https://github.com/LovelySharma-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-1 w-fit text-[9px] text-amber-100/35 transition-colors hover:text-amber-300/70"
+              >
+                made with ☕ by Lovely
+              </a>
             </div>
 
             <div className="flex items-center gap-2">
