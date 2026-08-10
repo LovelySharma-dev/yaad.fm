@@ -27,11 +27,13 @@ export const PomodoroTimer = () => {
   // initialise soft chime sound on finish
   useEffect(() => {
     chimeRef.current = new Howl({
-      src: ["https://odgfrwtkxsvjqlexoldj.supabase.co/storage/v1/object/public/yaad-audio/ui/pomodoro-chime.mp3.mp3"],
+      src: ["https://odgfrwtkxsvjqlexoldj.supabase.co/storage/v1/object/public/yaad-audio/ui/pomodoro-chime.mp3"],
       volume: 0.6,
+      html5: false,
     });
     return () => {
       chimeRef.current?.unload();
+      chimeRef.current = null;
     };
   }, []);
 
