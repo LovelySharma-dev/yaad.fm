@@ -45,13 +45,9 @@ export default function Home() {
     return () => clearInterval(interval);
   }, []);
 
-  /* =========================================================
-     AUDIO
-  ========================================================= */
+  /*   AUDIO*/
 
-  /* =========================================================
-   AUDIO
-========================================================= */
+
 
   useEffect(() => {
     const previous = audioRef.current;
@@ -69,7 +65,7 @@ export default function Home() {
       volume: 0.65,
 
       onload: () => {
-        console.log("Audio loaded:", activeStation.audioUrl);
+        // console.log("Audio loaded:", activeStation.audioUrl);
 
         if (shouldResumeRef.current) {
           sound.play();
